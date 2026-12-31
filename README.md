@@ -110,6 +110,9 @@ blaze proto app:app --output-dir ./proto_out
 
 This writes a `blaze_service.proto` file that you can compile with `protoc` or share with clients in any language.
 
+For a batch of predictions, [compare alert thresholds](examples/threshold_report/README.md)
+on the same saved scores. You can stop the gRPC server before running the report.
+
 ## Streaming
 
 To build a server-streaming endpoint (for example, returning tokens from an LLM), set `streaming=True`:
